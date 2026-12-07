@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Composition et allergènes des cookies Cookies Maison, préparés à Genève." />
+  <title>Composition & allergènes — Cookies Maison | Genève</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Great+Vibes&family=Source+Sans+3:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="index.html">
+      <span class="swiss-flag logo-flag" aria-hidden="true"></span>
+      <span class="logo-text">Cookies Maison</span>
+    </a>
+    <button class="nav-toggle" type="button" aria-label="Ouvrir le menu" aria-expanded="false">
+      <span></span><span></span>
+    </button>
+    <nav class="site-nav" aria-label="Navigation principale">
+      <a href="index.html#produits">Produits</a>
+      <a href="allergenes.html" aria-current="page">Composition</a>
+      <a href="commander.html">Commander</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="section-inner">
+        <p class="eyebrow">Transparence</p>
+        <h1>Composition &amp; allergènes</h1>
+        <p class="section-lead">Chaque cookie est préparé artisanalement à Genève. Voici les ingrédients principaux et les allergènes à connaître.</p>
+      </div>
+    </section>
+
+    <section class="section composition composition-page">
+      <div class="section-inner">
+        <div class="comp-grid">
+          <article class="comp-block reveal">
+            <h3>Cookie Chocolat Intense</h3>
+            <p class="comp-label">Composition</p>
+            <p>Farine de blé, beurre, sucre, œufs, cacao, chocolat noir (cacao, sucre, beurre de cacao), sel, levure chimique.</p>
+            <p class="comp-label">Allergènes</p>
+            <p class="allergens"><span>Gluten</span><span>Lait</span><span>Œufs</span><span>Soja*</span></p>
+            <p class="comp-note">*Peut être présent dans le chocolat. Traces possibles de fruits à coque.</p>
+          </article>
+
+          <article class="comp-block reveal">
+            <h3>Cookie Avoine &amp; Raisins</h3>
+            <p class="comp-label">Composition</p>
+            <p>Farine de blé, flocons d'avoine, beurre, sucre brun, œufs, raisins secs, cannelle, sel, levure chimique.</p>
+            <p class="comp-label">Allergènes</p>
+            <p class="allergens"><span>Gluten</span><span>Avoine</span><span>Lait</span><span>Œufs</span></p>
+            <p class="comp-note">Traces possibles de fruits à coque et de soja.</p>
+          </article>
+
+          <article class="comp-block reveal">
+            <h3>Cookie Agrume Citron</h3>
+            <p class="comp-label">Composition</p>
+            <p>Farine de blé, beurre, sucre, œufs, zeste de citron, jus de citron, sel, levure chimique.</p>
+            <p class="comp-label">Allergènes</p>
+            <p class="allergens"><span>Gluten</span><span>Lait</span><span>Œufs</span></p>
+            <p class="comp-note">Traces possibles de fruits à coque et de soja. Contient des agrumes.</p>
+          </article>
+
+          <article class="comp-block reveal">
+            <h3>Cookie Agrume Orange</h3>
+            <p class="comp-label">Composition</p>
+            <p>Farine de blé, beurre, sucre, œufs, zeste d'orange, jus d'orange, sel, levure chimique.</p>
+            <p class="comp-label">Allergènes</p>
+            <p class="allergens"><span>Gluten</span><span>Lait</span><span>Œufs</span></p>
+            <p class="comp-note">Traces possibles de fruits à coque et de soja. Contient des agrumes.</p>
+          </article>
+        </div>
+
+        <aside class="allergy-banner reveal">
+          <strong>Important</strong>
+          <p>Tous nos cookies contiennent du gluten, du lait et des œufs. Ils sont préparés dans le même atelier : des traces croisées d'allergènes restent possibles. Pour une allergie sévère, contactez-nous avant de commander.</p>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p class="footer-brand">Cookies Maison</p>
+      <p class="footer-tag">Cookies faits avec amour · Genève</p>
+      <p class="footer-swiss" aria-label="Produit suisse, Genève">
+        <span class="swiss-flag" aria-hidden="true"></span>
+        Suisse · Genève
+      </p>
+      <p class="footer-copy">© <span id="year"></span> Cookies Maison</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Commandez vos cookies Cookies Maison à Genève par WhatsApp ou e-mail." />
+  <title>Commander — Cookies Maison | Genève</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Great+Vibes&family=Source+Sans+3:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="index.html">
+      <span class="swiss-flag logo-flag" aria-hidden="true"></span>
+      <span class="logo-text">Cookies Maison</span>
+    </a>
+    <button class="nav-toggle" type="button" aria-label="Ouvrir le menu" aria-expanded="false">
+      <span></span><span></span>
+    </button>
+    <nav class="site-nav" aria-label="Navigation principale">
+      <a href="index.html#produits">Produits</a>
+      <a href="allergenes.html">Composition</a>
+      <a href="commander.html" aria-current="page">Commander</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="section-inner">
+        <p class="eyebrow">Commande · Genève</p>
+        <h1>Envie de cookies ?</h1>
+        <p class="section-lead">Commandez facilement par WhatsApp ou par e-mail. Retrait ou livraison à Genève selon disponibilité. Sachets 2, 5, 10 ou plus.</p>
+      </div>
+    </section>
+
+    <section class="section order">
+      <div class="section-inner">
+        <div class="order-channels">
+          <a class="channel channel-wa" href="https://wa.me/41799381168?text=Bonjour%20Cookies%20Maison%2C%20je%20souhaite%20passer%20une%20commande%20de%20cookies." target="_blank" rel="noopener noreferrer">
+            <span class="channel-label">WhatsApp</span>
+            <span class="channel-value">079 938 1168</span>
+            <span class="channel-hint">Réponse rapide · message prérempli</span>
+          </a>
+          <a class="channel channel-mail" href="mailto:commandes@cookiesmaison.ch?subject=Commande%20cookies%20Cookies%20Maison&body=Bonjour%2C%0A%0AJe%20souhaite%20commander%20%3A%0A-%20Cookie%20Chocolat%20Intense%20%3A%20%0A-%20Cookie%20Avoine%20%26%20Raisins%20%3A%20%0A-%20Cookie%20Agrume%20Citron%20%3A%20%0A-%20Cookie%20Agrume%20Orange%20%3A%20%0A%0APortion%20(pi%C3%A8ce%20%2F%20sachet%202-5-10%2B)%20%3A%20%0ANom%20%3A%20%0AT%C3%A9l%C3%A9phone%20%3A%20%0AMode%20(retrait%20%2F%20livraison)%20%3A%20%0A%0AMerci%20!">
+            <span class="channel-label">E-mail</span>
+            <span class="channel-value">commandes@cookiesmaison.ch</span>
+            <span class="channel-hint">Idéal pour les commandes détaillées</span>
+          </a>
+        </div>
+
+        <form class="order-form reveal" id="order-form" novalidate>
+          <h3>Préparer votre message</h3>
+          <p class="form-intro">Indiquez vos quantités et le format de sachet, puis envoyez via WhatsApp ou e-mail.</p>
+
+          <div class="form-grid">
+            <label>
+              <span>Votre nom</span>
+              <input type="text" name="name" required autocomplete="name" placeholder="Prénom Nom" />
+            </label>
+            <label>
+              <span>Téléphone</span>
+              <input type="tel" name="phone" autocomplete="tel" placeholder="079 …" />
+            </label>
+          </div>
+
+          <label>
+            <span>Format de portion</span>
+            <select name="portion">
+              <option value="piece">Par pièce</option>
+              <option value="2">Sachet de 2</option>
+              <option value="5">Sachet de 5</option>
+              <option value="10">Sachet de 10</option>
+              <option value="plus">Plus (à préciser dans le message)</option>
+            </select>
+          </label>
+
+          <fieldset class="qty-fieldset">
+            <legend>Quantités (nombre de pièces ou de sachets)</legend>
+            <label class="qty-row">
+              <span>Cookie Chocolat Intense</span>
+              <input type="number" name="qty_chocolat" min="0" max="100" value="0" />
+            </label>
+            <label class="qty-row">
+              <span>Cookie Avoine &amp; Raisins</span>
+              <input type="number" name="qty_avoine" min="0" max="100" value="0" />
+            </label>
+            <label class="qty-row">
+              <span>Cookie Agrume Citron</span>
+              <input type="number" name="qty_citron" min="0" max="100" value="0" />
+            </label>
+            <label class="qty-row">
+              <span>Cookie Agrume Orange</span>
+              <input type="number" name="qty_orange" min="0" max="100" value="0" />
+            </label>
+          </fieldset>
+
+          <label>
+            <span>Mode</span>
+            <select name="mode">
+              <option value="retrait">Retrait à Genève</option>
+              <option value="livraison">Livraison à Genève</option>
+            </select>
+          </label>
+
+          <label>
+            <span>Message (optionnel)</span>
+            <textarea name="message" rows="3" placeholder="Date souhaitée, allergies, occasion…"></textarea>
+          </label>
+
+          <div class="form-actions">
+            <button type="submit" class="btn btn-primary" data-channel="whatsapp">Envoyer via WhatsApp</button>
+            <button type="submit" class="btn btn-secondary" data-channel="email">Envoyer par e-mail</button>
+          </div>
+          <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p class="footer-brand">Cookies Maison</p>
+      <p class="footer-tag">Cookies faits avec amour · Genève</p>
+      <p class="footer-swiss" aria-label="Produit suisse, Genève">
+        <span class="swiss-flag" aria-hidden="true"></span>
+        Suisse · Genève
+      </p>
+      <p class="footer-copy">© <span id="year"></span> Cookies Maison</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
