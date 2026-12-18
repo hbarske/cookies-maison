@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Cookie Agrume Citron — sablés au citron faits maison à Genève. Composition, allergènes, formats et conservation." />
+  <title>Cookie Agrume Citron — Cookies Maison | Genève</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Great+Vibes&family=Source+Sans+3:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="index.html">
+      <span class="swiss-flag logo-flag" aria-hidden="true"></span>
+      <span class="logo-text">Cookies Maison</span>
+    </a>
+    <button class="nav-toggle" type="button" aria-label="Ouvrir le menu" aria-expanded="false">
+      <span></span><span></span>
+    </button>
+    <nav class="site-nav" aria-label="Navigation principale">
+      <a href="index.html#produits" aria-current="page">Produits</a>
+      <a href="allergenes.html">Composition</a>
+      <a href="commander.html">Commander</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-hero product-detail-hero">
+      <div class="section-inner product-detail-top">
+        <p class="eyebrow"><a href="index.html#produits">← Nos cookies</a></p>
+        <h1>Cookie Agrume Citron</h1>
+        <p class="section-lead">Sablés au citron — biscuits blonds faits maison à Genève.</p>
+      </div>
+    </section>
+
+    <section class="section product-detail">
+      <div class="section-inner product-detail-grid">
+        <div class="product-detail-visual reveal">
+          <img src="assets/cookie-citron.jpg" alt="Cookie Agrume Citron — sablés au citron" />
+        </div>
+
+        <div class="product-detail-body reveal">
+          <p>Biscuit blond parfumé au zeste et au jus de citron — croustillant à l’extérieur, tendre à l’intérieur ; frais et lumineux, parfait avec un thé.</p>
+
+          <ul class="meta-list">
+            <li><span>Texture</span> Croustillant / tendre</li>
+            <li><span>Poids</span> 22–25 g par pièce</li>
+            <li><span>Portion</span> Par pièce ou sachet 2 · 5 · 10 ou plus</li>
+            <li><span>Prix</span> 45 CHF/kg</li>
+          </ul>
+
+          <div class="product-detail-actions">
+            <a class="btn btn-primary" href="commander.html">Commander</a>
+            <a class="btn btn-secondary" href="allergenes.html">Composition &amp; allergènes</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section composition composition-page">
+      <div class="section-inner">
+        <p class="eyebrow">Fiche produit</p>
+        <h2>Composition &amp; allergènes</h2>
+
+        <article class="comp-block reveal">
+          <p class="comp-label">Composition</p>
+          <p>Farine de blé, beurre, sucre, œufs, jus de citron fraîchement pressé, zeste de citron, poudre à lever, sel.</p>
+          <p class="comp-label">Allergènes</p>
+          <p class="allergens"><span>Gluten</span><span>Lait</span><span>Œufs</span></p>
+          <p class="comp-note">Peut contenir des traces de fruits à coque et de soja. Pour les traces liées aux emballages d’ingrédients (ex. poudre à lever), vérifier aussi les mentions fabricant.</p>
+        </article>
+
+        <div class="comp-grid" style="margin-top: 2rem;">
+          <article class="comp-block reveal">
+            <h3>Conservation</h3>
+            <p>Au frais et au sec, si possible à l’abri de la lumière. Durée indicative : environ 1 mois.</p>
+          </article>
+          <article class="comp-block reveal">
+            <h3>Valeurs nutritionnelles</h3>
+            <p>Moyennes pour 100 g : 1 806 kJ / 432 kcal — matières grasses 18,0 g (dont saturés 11,3 g) — glucides 58,3 g (dont sucres 18,8 g) — protéines 7,9 g — sel 0,86 g.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p class="footer-brand">Cookies Maison</p>
+      <p class="footer-tag">Cookies faits avec amour · Genève</p>
+      <p class="footer-swiss" aria-label="Produit suisse, Genève">
+        <span class="swiss-flag" aria-hidden="true"></span>
+        Suisse · Genève
+      </p>
+      <p class="footer-copy">© <span id="year"></span> Cookies Maison</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
